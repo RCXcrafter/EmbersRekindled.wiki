@@ -67,7 +67,7 @@ Emitters will always connect to blocks in this tag if they are below the emitter
 Blocks in this tag can have their capabilities proxied by mechanical cores.
 
 `embers:heat_sources`  
-Blocks in this tag can be used ad heat sources for the pressure refinery.
+Blocks in this tag can be used as heat sources for the pressure refinery.
 
 `embers:reservoir_expansion`  
 Blocks in this tag add capacity to the reservoir when placed above it. Used by caminite rings.
