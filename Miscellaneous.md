@@ -1,6 +1,6 @@
 # Item Predicates
 `embers:augment`  
-This predicate matches if the item has at least the specified level of the specified augment. This is used by the superheater loot modifier which autosmelts anything that matches the predicate.
+This predicate matches if the item has at least the specified level of the specified augment. This is used by the superheater loot modifier which autosmelts anything that matches the conditions.
 
 **Parameters:**  
 * `augment` (string) id of the augment
