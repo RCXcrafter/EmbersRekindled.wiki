@@ -14,7 +14,7 @@ Items in this tag can't be broken down on the dawnstone anvil.
 Items in this tag can't be repaired on the dawnstone anvil.
 
 `embers:tinker_hammer`  
-This tag is only used in the recipe to create a plate from two ingots, no functionality is tied to this tag.
+This tag is only used in the recipe to create a plate from two ingots, no actual functionality is tied to this tag.
 
 `embers:inscribable_paper`  
 Items in this tag can be inserted into the mnemonic inscriber to create alchemical notes.
