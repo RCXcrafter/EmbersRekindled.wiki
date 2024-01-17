@@ -55,61 +55,45 @@ Items in this tag can be put on the bottom of an alchemy pedestal
 ## Block Tags
 
 `embers:emitter_connection`  
-
+Causes emitters and extractors to connect to this block when placed on one. The emitter will attempt to use the blockstate properties to figure out if the block is connected to the emitter and creates a connection if it is. This connection is purely visual.
 
 `embers:emitter_connection/floor`  
-
+Emitters will always connect to blocks in this tag if they are above the emitter. Used for floor torches.
 
 `embers:emitter_connection/ceiling`  
-
-
-`embers:item_pipe_connection`  
-
-
-`embers:item_pipe_connection/toggleable`  
-
-
-`embers:fluid_pipe_connection`  
-
-
-`embers:fluid_pipe_connection/toggleable`  
-
+Emitters will always connect to blocks in this tag if they are below the emitter. Used for hanging signs.
 
 `embers:mech_core_proxyable`  
-
+Blocks in this tag can have their capabilities proxied by mechanical cores.
 
 `embers:heat_sources`  
-
+Blocks in this tag can be used ad heat sources for the pressure refinery.
 
 `embers:reservoir_expansion`  
-
+Blocks in this tag add capacity to the reservoir when placed above it. Used by caminite rings.
 
 `embers:chamber_connection`  
+The combustion chamber and catalysis chamber will connect to blocks in this tag, this connection is purely visual. Used by the ignem reactor.
 
+`embers:dials`  
+Contains all dial type blocks, including the clockwork attenuator. Currently only used for emitter connections.
 
 ## Shared Block/Item Tags
+Note that for most of these tags it's important that the tag is added to both the block and the item.
 
 `embers:world_bottom`  
+This tag is used for ember bore recipes, it's intended to contain any blocks that occur at the bottom of the world like bedrock.
 
-
-`embers:pristine_copper`  
-
-
-`embers:exposed_copper`  
-
-
-`embers:weathered_copper`  
-
-
-`embers:oxidized_copper`  
-
+`embers:pristine_copper` `embers:exposed_copper` `embers:weathered_copper` `embers:oxidized_copper`  
+These tags are used for the metal coefficient recipes that use copper blocks. For balance reasons, waxed copper should not be included in these.
 
 `embers:crystal_seeds`  
+This tag contains crystal seeds of all types, items in this tag can be used to craft crystal seeds of other types.
 
 ## Fluid Tags
 
 `embers:watery`  
-
+Fluids in this tag can cause molten metals to turn into solidified metal when they collide in the world.
 
 `embers:ingot_tooltip`  
-`tconstruct:tooltips/metal`
+Fluids in this tag get ingot tooltips in jei and on the fluid dial. This tag contains `tconstruct:tooltips/metal` since embers uses the same ingot to fluid values as tinkers construct.
