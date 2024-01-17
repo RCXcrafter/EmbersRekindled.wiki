@@ -22,3 +22,29 @@ An example of a recipe using this ingredient is the ancient motive core augment 
 ```
 
 `embers:has_augment`  
+This ingredient matches if the base ingredient matches and the item has at least the specified level of the specified augment. This ingredient can be inverted to only match items that have less than the specified level of the specified augment. This ingredient only matches items that have heat, **even when inverted**.  
+An example of a recipe using this ingredient is the tinkers lens augment recipe.
+```
+{
+  "type": "embers:tool_augment",
+  "augment": "embers:tinker_lens",
+  "input": {
+    "item": "embers:tinker_lens"
+  },
+  "tool": {
+    "type": "embers:has_augment",
+    "augment": "embers:tinker_lens",
+    "base": {
+      "type": "forge:difference",
+      "base": {
+        "tag": "embers:augmentables/armors/helmets"
+      },
+      "subtracted": {
+        "tag": "embers:tinker_lens_helmets"
+      }
+    },
+    "inverted": true,
+    "level": 1
+  }
+}
+```
