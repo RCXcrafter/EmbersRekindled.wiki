@@ -50,7 +50,7 @@ Any boots that can have augments added to them. Items tagged as `forge:armors/bo
 This tag blacklists an item from the tinkers' sight augment recipe and whitelists it for the tinkers' blindness recipe. No actual gameplay functionality is tied to this tag.
 
 `embers:aspectus`  
-Items in this tag can be put on the bottom of an alchemy pedestal
+Items in this tag can be put on the bottom of an alchemy pedestal.
 
 # Block Tags
 
