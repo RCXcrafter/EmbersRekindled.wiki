@@ -1,6 +1,6 @@
 This page describes some of the tags that Embers Rekindled uses and what their purpose is.
 
-## Item Tags
+# Item Tags
 `embers:pipe_uncloggers`  
 Items in this tag are able to unclog pipes with a right click.
 
@@ -52,7 +52,7 @@ This tag blacklists an item from the tinkers' sight augment recipe and whitelist
 `embers:aspectus`  
 Items in this tag can be put on the bottom of an alchemy pedestal
 
-## Block Tags
+# Block Tags
 
 `embers:emitter_connection`  
 Causes emitters and extractors to connect to this block when placed on one. The emitter will attempt to use the blockstate properties to figure out if the block is connected to the emitter and creates a connection if it is. This connection is purely visual.
@@ -78,7 +78,7 @@ The combustion chamber and catalysis chamber will connect to blocks in this tag,
 `embers:dials`  
 Contains all dial type blocks, including the clockwork attenuator. Currently only used for emitter connections.
 
-## Shared Block/Item Tags
+# Shared Block/Item Tags
 Note that for most of these tags it's important that the tag is added to both the block and the item.
 
 `embers:world_bottom`  
@@ -90,7 +90,7 @@ These tags are used for the metal coefficient recipes that use copper blocks. Fo
 `embers:crystal_seeds`  
 This tag contains crystal seeds of all types, items in this tag can be used to craft crystal seeds of other types.
 
-## Fluid Tags
+# Fluid Tags
 
 `embers:watery`  
 Fluids in this tag can cause molten metals to turn into solidified metal when they collide in the world.
