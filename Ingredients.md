@@ -1,0 +1,24 @@
+This page describes the custom ingredient types added by embers rekindled. By default, these are only used in dawnstone anvil recipes but they should work in any recipe that uses normal ingredients.
+
+`embers:has_heat`  
+This ingredient matches if the base ingredient matches and the item has any amount of heat (0 heat also counts as an amount). This ingredient can be inverted to only match items with no heat.  
+An example of a recipe using this ingredient is the ancient motive core augment recipe.
+
+```
+{
+  "type": "embers:tool_augment",
+  "augment": "embers:core",
+  "input": {
+    "item": "embers:ancient_motive_core"
+  },
+  "tool": {
+    "type": "embers:has_heat",
+    "base": {
+      "tag": "embers:augmentables"
+    },
+    "inverted": true
+  }
+}
+```
+
+`embers:has_augment`  
