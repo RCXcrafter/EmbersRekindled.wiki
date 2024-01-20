@@ -148,16 +148,19 @@ Note that while there is no limit on how many inputs a mixing recipe can have, t
 # Metal Coefficient
 `embers:metal_coefficient`
 
+Used by the pressure refinery to determine the production multiplier. Note that any block tags used here need to also exist as item tags.
+
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `block_tag` (String) block tag to check for
+* `coefficient` (double) ember production multiplier
 
 **Example:**
 ```
-
+{
+  "type": "embers:metal_coefficient",
+  "block_tag": "forge:storage_blocks/gold",
+  "coefficient": 3.0
+}
 ```
 
 # Alchemy
