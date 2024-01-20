@@ -286,73 +286,43 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
 # Dawnstone Anvil
 `embers:tool_repair`
 
-**Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
-
-**Example:**
-```
-
-```
+This recipe type is used for tool repairing, there should only ever be one instace of this. It can be disabled to remove all tool repairing from the dawnstone anvil. Individual items can be blacklisted from this recipe by adding them to the `embers:anvil_repair_blacklist` item tag.
 
 `embers:tool_materia_repair`
 
-**Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
-
-**Example:**
-```
-
-```
+This recipe type is used for tool repairing with isolated materia, there should only ever be one instace of this. It can be disabled to remove all materia repairing from the dawnstone anvil. Individual items can be blacklisted from this recipe by adding them to the `embers:materia_repair_blacklist` item tag.
 
 `embers:tool_breakdown`
 
-**Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
-
-**Example:**
-```
-
-```
+This recipe type is used for breaking down tools, there should only ever be one instace of this. It can be disabled to remove breaking down tools from the dawnstone anvil. Individual items can be blacklisted from this recipe by adding them to the `embers:anvil_breakdown_blacklist` item tag.
 
 `embers:tool_augment`
 
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `tool` (Ingredient) tool to add the augment to
+* `input` (Ingredient) item being hammered on the tool (can be reclaimed by removing the augment)
+* `augment` (String) id of the augment
 
 **Example:**
 ```
-
+{
+  "type": "embers:tool_augment",
+  "augment": "embers:cinder_jet",
+  "input": {
+    "item": "embers:cinder_jet"
+  },
+  "tool": {
+    "type": "embers:has_heat",
+    "base": {
+      "tag": "embers:augmentables/armors"
+    }
+  }
+}
 ```
 
 `embers:tool_augment_remove`
 
-**Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
-
-**Example:**
-```
-
-```
+This recipe type is used for removing augments from tools, there should only ever be one instace of this. It can be disabled to disallow removing augments from tools (not recommended).
 
 # Crafting
 `embers:gem_socket`
