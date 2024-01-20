@@ -1,4 +1,4 @@
-This page describes some of the tags that Embers Rekindled uses and what their purpose is.
+This page lists some of the tags that Embers Rekindled uses and what their purpose is.
 
 # Item Tags
 `embers:pipe_uncloggers`  
@@ -29,7 +29,7 @@ Any tools or armor pieces that can have augments added to them.
 Any tools that can have augments added to them. Items tagged as `forge:tools` are in this tag by default.
 
 `embers:augmentables/projectiles`  
-Any projectile weapons that can have augments added to them. By default only the blazing ray and conder staff.
+Any projectile weapons that can have augments added to them. By default only the blazing ray and cinder staff.
 
 `embers:augmentables/armors`  
 Any armor pieces that can have augments added to them.
