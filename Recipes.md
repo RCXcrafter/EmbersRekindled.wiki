@@ -327,7 +327,7 @@ This recipe type is used for removing augments from tools, there should only eve
 # Crafting
 `embers:gem_socket`
 
-This recipe is used for attaching inflictor gems to ashen armor pieces, there should only ever be one instace of this. Most of the behaviour of this recipe is hardcoded but the required item can be modified.
+This recipe is used for attaching inflictor gems to ashen armor pieces. Most of the behaviour of this recipe is hardcoded but the required item can be modified.
 
 **Parameters:**  
 * `ingredient` (Ingredient) item required to attach gems to the armor piece
@@ -336,7 +336,7 @@ This recipe is used for attaching inflictor gems to ashen armor pieces, there sh
 ```
 {
   "type": "embers:gem_socket",
-  "": {
+  "ingredient": {
     "tag": "forge:string"
   }
 }
