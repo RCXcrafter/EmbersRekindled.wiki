@@ -33,7 +33,7 @@ This ingredient only matches items that have heat, **even when inverted**.
 **Parameters:**  
 * `base` (Ingredient) the base ingredient to match
 * `augment` (string) id of the augment
-* `level` (integer) level of the augment (optional, default: 1)
+* `level` (integer) level of the augment
 * `inverted` (boolean) if the ingredient should match items below the specified level (optional, default: false)
 
 An example of a recipe using this ingredient is the tinkers lens augment recipe:
