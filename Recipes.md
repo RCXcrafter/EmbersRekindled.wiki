@@ -220,29 +220,42 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
 `embers:boiling`
 
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `output` (FluidStack) boiled fluid
+* `input` (FluidIngredient) fluid to boil
 
 **Example:**
 ```
-
+{
+  "type": "embers:boiling",
+  "input": {
+    "amount": 1,
+    "tag": "minecraft:water"
+  },
+  "output": {
+    "amount": 5,
+    "fluid": "embers:steam"
+  }
+}
 ```
 
 # Gaseous Fuel
 `embers:gaseous_fuel`
 
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `input` (FluidIngredient) fluid to burn as fuel
+* `burn_time` (integer) for how long this fuel lasts in ticks
+* `power_multiplier` (double) multiplier for steam engine, currently unused
 
 **Example:**
-```
+```{
+  "type": "embers:gaseous_fuel",
+  "burn_time": 1,
+  "input": {
+    "amount": 1,
+    "name": "embers:steam"
+  },
+  "power_multiplier": 2.0
+}
 
 ```
 
@@ -250,15 +263,24 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
 `embers:catalysis_combustion`
 
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `input` (Ingredient) item to burn
+* `machine` (Ingredient) the machine for which this recipe applies, can be `embers:catalysis_chamber` or `embers:combustion_chamber`
+* `burn_time` (integer) for how long this item lasts in ticks
+* `multiplier` (double) ember production multiplier
 
 **Example:**
 ```
-
+{
+  "type": "embers:catalysis_combustion",
+  "burn_time": 400,
+  "input": {
+    "tag": "forge:gunpowder"
+  },
+  "machine": {
+    "item": "embers:catalysis_chamber"
+  },
+  "multiplier": 3.0
+}
 ```
 
 # Dawnstone Anvil
