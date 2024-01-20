@@ -1,7 +1,8 @@
 This page describes the custom ingredient types added by embers rekindled. By default, these are only used in dawnstone anvil recipes but they should work in any recipe that uses normal ingredients.
 
 `embers:has_heat`  
-This ingredient matches if the base ingredient matches and the item has any amount of heat (0 heat also counts as an amount). This ingredient can be inverted to only match items with no heat.  
+This ingredient matches if the base ingredient matches and the item has any amount of heat (0 heat also counts as an amount). This ingredient can be inverted to only match items with no heat.
+
 **Parameters:**  
 * `base` (Ingredient) the base ingredient to match
 * `inverted` (boolean) if the ingredient should match items with no heat (optional, default: false)
