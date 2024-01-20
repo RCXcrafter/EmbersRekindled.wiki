@@ -166,16 +166,54 @@ Used by the pressure refinery to determine the production multiplier. Note that 
 # Alchemy
 `embers:alchemy`
 
+Note that while any item can be used as an aspectus, only items in the `embers:aspectus` item tag can be placed on the bottom of an alchemy pedestal so make sure to add that tag to your custom aspecti.
+
+There is no limit to the amount of ingredients in an alchemy recipe but any more than 7 will not display quite correctly on the codebreaking slate and alchemical note.
+
 **Parameters:**  
-* `` () 
-* `` () 
-* `` () (optional, default: )
-* `` () (optional, default: )
-* `` () (optional, default: )
+* `tablet` (Ingredient) input item on the exchange tablet
+* `inputs` (Ingredient[]) list of input items
+* `aspects` (Ingredient[]) list of aspecti that can be used
+* `output` (ItemStack) item produced if recipe succeeds
+* `failure` (ItemStack) item produced if recipe fails (optional, default: alchemical waste)
 
 **Example:**
 ```
-
+{
+  "type": "embers:alchemy",
+  "aspects": [
+    {
+      "tag": "embers:aspectus/copper"
+    },
+    {
+      "tag": "embers:aspectus/iron"
+    }
+  ],
+  "failure": {
+    "item": "minecraft:cobblestone"
+  },
+  "inputs": [
+    {
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "item": "minecraft:cobblestone"
+    },
+    {
+      "item": "minecraft:cobblestone"
+    }
+  ],
+  "output": {
+    "count": 4,
+    "item": "minecraft:netherrack"
+  },
+  "tablet": {
+    "item": "embers:ember_grit"
+  }
+}
 ```
 
 # Boiling
