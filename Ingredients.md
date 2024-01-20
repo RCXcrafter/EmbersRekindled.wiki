@@ -2,8 +2,11 @@ This page describes the custom ingredient types added by embers rekindled. By de
 
 `embers:has_heat`  
 This ingredient matches if the base ingredient matches and the item has any amount of heat (0 heat also counts as an amount). This ingredient can be inverted to only match items with no heat.  
-An example of a recipe using this ingredient is the ancient motive core augment recipe.
+**Parameters:**  
+* `base` (Ingredient) the base ingredient to match
+* `inverted` (boolean) if the ingredient should match items with no heat (optional, default: false)
 
+An example of a recipe using this ingredient is the ancient motive core augment recipe:
 ```
 {
   "type": "embers:tool_augment",
@@ -22,8 +25,17 @@ An example of a recipe using this ingredient is the ancient motive core augment 
 ```
 
 `embers:has_augment`  
-This ingredient matches if the base ingredient matches and the item has at least the specified level of the specified augment. This ingredient can be inverted to only match items that have less than the specified level of the specified augment. This ingredient only matches items that have heat, **even when inverted**.  
-An example of a recipe using this ingredient is the tinkers lens augment recipe.
+This ingredient matches if the base ingredient matches and the item has at least the specified level of the specified augment. This ingredient can be inverted to only match items that have less than the specified level of the specified augment.
+
+This ingredient only matches items that have heat, **even when inverted**.  
+
+**Parameters:**  
+* `base` (Ingredient) the base ingredient to match
+* `augment` (string) id of the augment
+* `level` (integer) level of the augment (optional, default: 1)
+* `inverted` (boolean) if the ingredient should match items below the specified level (optional, default: false)
+
+An example of a recipe using this ingredient is the tinkers lens augment recipe:
 ```
 {
   "type": "embers:tool_augment",
