@@ -249,7 +249,8 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
 * `power_multiplier` (double) multiplier for steam engine, currently unused
 
 **Example:**
-```{
+```
+{
   "type": "embers:gaseous_fuel",
   "burn_time": 1,
   "input": {
@@ -258,7 +259,6 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
   },
   "power_multiplier": 2.0
 }
-
 ```
 
 # Catalysis & Combustion
