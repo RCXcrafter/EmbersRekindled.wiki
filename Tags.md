@@ -76,7 +76,7 @@ Blocks in this tag add capacity to the reservoir when placed above it. Used by c
 The combustion chamber and catalysis chamber will connect to blocks in this tag, this connection is purely visual. Used by the ignem reactor.
 
 `embers:dials`  
-Contains all dial type blocks, including the clockwork attenuator. Currently only used for emitter connections.
+Contains all dial type blocks, including the clockwork attenuator and atmospheric gauge. Currently only used for emitter connections.
 
 # Shared Block/Item Tags
 Note that for most of these tags it's important that the tag is added to both the block and the item.
