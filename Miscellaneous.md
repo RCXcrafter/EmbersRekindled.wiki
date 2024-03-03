@@ -36,7 +36,7 @@ This predicate matches if the item has at least the specified level of the speci
 # Structure Types
 `embers:cave_structure`
 
-This strusture type is identical to `minecraft:jigsaw` except that it attempts to find cave floors anywhere below its generation point and places the structure at a random one. If it can't find any, it will randomly place the structure anywhere below the generation point. Used by the small ruin structures.
+This structure type is identical to `minecraft:jigsaw` except that it attempts to find cave floors anywhere below its generation point and places the structure at a random one. If it can't find any, it will randomly place the structure anywhere below the generation point. Used by the small ruin structures.
 
 # Structure Processors
 `embers:entity_mobilizer`
