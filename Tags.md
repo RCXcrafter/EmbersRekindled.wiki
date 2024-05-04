@@ -19,6 +19,9 @@ This tag is only used in the recipe to create a plate from two ingots, no actual
 `embers:inscribable_paper`  
 Items in this tag can be inserted into the mnemonic inscriber to create alchemical notes.
 
+`embers:normal_walk_speed_tool`
+Items in this tag will allow the player to walk at normal speed while being used/charged. Still prevents starting sprinting while using.
+
 `embers:augmentables`  
 Any items that can have augments added to them.
 
