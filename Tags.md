@@ -22,7 +22,7 @@ Items in this tag can be inserted into the mnemonic inscriber to create alchemic
 `embers:normal_walk_speed_tool`  
 Items in this tag will allow the player to walk at normal speed while being used/charged. Still prevents sprinting while using. The blazing ray and cinder staff are in this tag by default.
 
-`embers:gauge_overlay`
+`embers:gauge_overlay`  
 Tag for items that render an overlay in the center of the screen when held, intended for addons that want to add items similar to the atmospheric gauge to prevent overlap. An atmospheric gauge in the offhand will not render the overlay if an item with this tag is in the mainhand. An atmospheric gauge placed in the world will not render the overlay if an item with this tag is in any hand.
 
 `embers:augmentables`  
