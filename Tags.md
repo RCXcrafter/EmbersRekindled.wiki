@@ -25,6 +25,9 @@ Items in this tag will allow the player to walk at normal speed while being used
 `embers:gauge_overlay`  
 Tag for items that render an overlay in the center of the screen when held, intended for addons that want to add items similar to the atmospheric gauge to prevent overlap. An atmospheric gauge in the offhand will not render the overlay if an item with this tag is in the mainhand. An atmospheric gauge placed in the world will not render the overlay if an item with this tag is in any hand.
 
+`embers:cinder_plinth_blacklist`  
+Items in this tag can't be inserted into the cinder plinth so you don't accidentally destroy them.
+
 `embers:augmentables`  
 Any items that can have augments added to them.
 
