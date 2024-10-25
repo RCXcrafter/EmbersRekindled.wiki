@@ -246,7 +246,7 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
 **Parameters:**  
 * `input` (FluidIngredient) fluid to burn as fuel
 * `burn_time` (integer) for how long this fuel lasts in ticks
-* `power_multiplier` (double) multiplier for steam engine, currently unused
+* `power_multiplier` (double) multiplier for catalytic plug and wildfire stirling
 
 **Example:**
 ```
