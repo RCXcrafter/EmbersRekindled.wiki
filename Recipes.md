@@ -43,6 +43,9 @@ If the dimensions/biomes list is left empty, the recipe will work in any dimensi
   "weight": 20
 }
 ```
+`embers:excavation`
+
+This is a variation on the boring recipe with the same syntax. Recipes of this type require the excavation buckets upgrade to be attached to the bore.
 
 # Ember Activation
 `embers:ember_activation`
@@ -217,6 +220,10 @@ There is no limit to the amount of ingredients in an alchemy recipe but any more
   }
 }
 ```
+`embers:alchemy_for_babies`
+
+This is a variation of the alchemy recipe with the same syntax. The difference is that this recipe type guarantees that all aspecti are used at least once in the recipe.  
+This is useful for early game recipes when the player has not yet learned that not all possible aspecti are always used in a recipe.
 
 # Boiling
 `embers:boiling`
